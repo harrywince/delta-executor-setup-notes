@@ -1,1 +1,3 @@
-# delta-executor-setup-notes
+# Delta Executor setup notes — дельта роблокс
+
+This is a short setup guide repo, not a download mirror. Delta Executor (Delta X) is a Roblox script executor, mobile-first, current Android build v2.747. What this repo covers: Android install steps, requirements (Android 8.0+, 64-bit, 3 GB RAM), the 24-hour free key, and what to do after a Roblox update breaks the app. No APK file is hosted here — get builds only from official Delta channels, and check any file on VirusTotal first. Full guide in English: дельта роблокс — http://deltaexecutorees.com Use a secondary Roblox account. Using any executor breaks Roblox rules, so there is always a ban risk.
